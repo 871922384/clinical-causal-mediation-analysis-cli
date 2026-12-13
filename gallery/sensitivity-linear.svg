@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#52606d"/>
+</marker>
+</defs>
+<rect x="0.00" y="0.00" width="920.00" height="660.00" fill="#ffffff"/>
+<text x="60.00" y="46.00" font-size="20.00" fill="#1f2933" text-anchor="start" font-weight="bold">Sensitivity of the ACME to residual correlation</text>
+<text x="60.00" y="70.00" font-size="12.00" fill="#52606d" text-anchor="start">Imai-Keele-Yamamoto correlated-residual analysis</text>
+<rect x="96.00" y="104.00" width="756.00" height="408.00" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.00"/>
+<line x1="96.00" y1="448.08" x2="852.00" y2="448.08" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="84.00" y="452.08" font-size="10.00" fill="#52606d" text-anchor="end">-10.000</text>
+<line x1="96.00" y1="336.53" x2="852.00" y2="336.53" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="84.00" y="340.53" font-size="10.00" fill="#52606d" text-anchor="end">-5.000</text>
+<line x1="96.00" y1="224.99" x2="852.00" y2="224.99" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="84.00" y="228.99" font-size="10.00" fill="#52606d" text-anchor="end">0.000</text>
+<line x1="96.00" y1="113.44" x2="852.00" y2="113.44" stroke="#d9e2ec" stroke-width="0.80"/>
+<text x="84.00" y="117.44" font-size="10.00" fill="#52606d" text-anchor="end">5.000</text>
+<line x1="264.00" y1="512.00" x2="264.00" y2="518.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="264.00" y="534.00" font-size="10.00" fill="#52606d" text-anchor="middle">-0.50</text>
+<line x1="474.00" y1="512.00" x2="474.00" y2="518.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="474.00" y="534.00" font-size="10.00" fill="#52606d" text-anchor="middle">0.00</text>
+<line x1="684.00" y1="512.00" x2="684.00" y2="518.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="684.00" y="534.00" font-size="10.00" fill="#52606d" text-anchor="middle">0.50</text>
+<text x="474.00" y="556.00" font-size="12.00" fill="#1f2933" text-anchor="middle">rho  (residual correlation)</text>
+<text x="96.00" y="98.00" font-size="11.00" fill="#52606d" text-anchor="start">ACME(rho)</text>
+<path d="M 96.00,138.00 L 117.00,146.22 L 138.00,154.73 L 159.00,163.45 L 180.00,172.12 L 201.00,180.50 L 222.00,189.36 L 243.00,198.31 L 264.00,206.77 L 285.00,215.10 L 306.00,223.20 L 327.00,231.11 L 348.00,239.06 L 369.00,246.64 L 390.00,254.13 L 411.00,261.41 L 432.00,268.75 L 453.00,276.01 L 474.00,283.14 L 495.00,290.55 L 516.00,298.03 L 537.00,305.20 L 558.00,312.04 L 579.00,318.89 L 600.00,325.55 L 621.00,332.56 L 642.00,339.53 L 663.00,346.43 L 684.00,353.56 L 705.00,360.25 L 726.00,367.24 L 747.00,374.29 L 768.00,381.29 L 789.00,388.11 L 810.00,394.72 L 831.00,401.58 L 852.00,408.14 L 852.00,478.00 L 831.00,468.70 L 810.00,459.81 L 789.00,450.71 L 768.00,441.42 L 747.00,432.50 L 726.00,423.43 L 705.00,414.41 L 684.00,405.34 L 663.00,396.66 L 642.00,387.92 L 621.00,378.81 L 600.00,370.37 L 579.00,362.03 L 558.00,353.74 L 537.00,345.10 L 516.00,336.40 L 495.00,327.70 L 474.00,319.17 L 453.00,311.00 L 432.00,302.93 L 411.00,294.46 L 390.00,286.21 L 369.00,278.46 L 348.00,270.82 L 327.00,263.26 L 306.00,255.59 L 285.00,248.07 L 264.00,240.27 L 243.00,232.71 L 222.00,225.07 L 201.00,217.92 L 180.00,210.85 L 159.00,203.72 L 138.00,196.99 L 117.00,189.90 L 96.00,182.87 Z" fill="#2563eb" fill-opacity="0.16"/>
+<line x1="96.00" y1="224.99" x2="852.00" y2="224.99" stroke="#52606d" stroke-width="1.20" stroke-dasharray="6 4"/>
+<text x="846.00" y="217.99" font-size="10.00" fill="#52606d" text-anchor="end">ACME = 0</text>
+<path d="M 96.00,160.96 L 117.00,168.78 L 138.00,176.61 L 159.00,184.43 L 180.00,192.26 L 201.00,200.08 L 222.00,207.90 L 243.00,215.73 L 264.00,223.55 L 285.00,231.38 L 306.00,239.20 L 327.00,247.03 L 348.00,254.85 L 369.00,262.68 L 390.00,270.50 L 411.00,278.32 L 432.00,286.15 L 453.00,293.97 L 474.00,301.80 L 495.00,309.62 L 516.00,317.45 L 537.00,325.27 L 558.00,333.10 L 579.00,340.92 L 600.00,348.74 L 621.00,356.57 L 642.00,364.39 L 663.00,372.22 L 684.00,380.04 L 705.00,387.87 L 726.00,395.69 L 747.00,403.52 L 768.00,411.34 L 789.00,419.17 L 810.00,426.99 L 831.00,434.81 L 852.00,442.64" fill="none" stroke="#2563eb" stroke-width="2.40" stroke-linejoin="round"/>
+<line x1="267.85" y1="104.00" x2="267.85" y2="512.00" stroke="#0f766e" stroke-width="1.20" stroke-dasharray="4 4"/>
+<text x="275.85" y="122.00" font-size="12.00" fill="#0f766e" text-anchor="start" font-weight="bold">rho* = -0.491</text>
+<rect x="264.35" y="221.49" width="7.00" height="7.00" fill="#0f766e" rx="3.50"/>
+<rect x="628.00" y="60.00" width="20.00" height="10.00" fill="#2563eb" rx="2.00" fill-opacity="0.30"/>
+<text x="658.00" y="69.00" font-size="11.00" fill="#52606d" text-anchor="start">95% confidence ribbon</text>
+<line x1="628.00" y1="82.00" x2="648.00" y2="82.00" stroke="#2563eb" stroke-width="2.40"/>
+<text x="658.00" y="86.00" font-size="11.00" fill="#52606d" text-anchor="start">ACME(rho)</text>
+<text x="60.00" y="596.00" font-size="11.00" fill="#52606d" text-anchor="start">R_M^2 x R_Y^2 at the zero crossing = 0.2409   |   1000 bootstrap replicates</text>
+<text x="60.00" y="626.00" font-size="10.00" fill="#52606d" text-anchor="start">Synthetic data only. Generated by clinical-mediation 1.0.0.</text>
+</svg>

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-mediation-cli"
+version = "1.0.0"
+description = "Zero-dependency clinical causal mediation analysis CLI (Imai-Keele-Tingley ACME/ADE, Sobel, interaction, rho sensitivity) with deterministic SVG reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "clinical-mediation contributors" }]
+keywords = [
+    "causal-inference",
+    "mediation-analysis",
+    "acme",
+    "ade",
+    "biostatistics",
+    "sensitivity-analysis",
+    "clinical-research",
+    "reproducible-research",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["setuptools>=68", "wheel"]
+
+[project.scripts]
+clinical-mediation = "clinical_mediation_cli.cli:main"
+
+[project.urls]
+Homepage = "https://jikeyan.cn/en/tools/"
+Documentation = "https://jikeyan.cn/en/tools/"
+Repository = "https://github.com/871922384/clinical-causal-mediation-analysis-cli"
+Changelog = "https://github.com/871922384/clinical-causal-mediation-analysis-cli/releases"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clinical_mediation_cli = ["py.typed"]

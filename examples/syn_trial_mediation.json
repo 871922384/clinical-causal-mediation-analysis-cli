@@ -1,0 +1,3605 @@
+{
+ "dataset": "SYN-trial",
+ "rows": [
+  {
+   "subject_id": "SYN-0001",
+   "treatment": 0,
+   "mediator": 52.03,
+   "outcome": -17.24,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 37.5
+  },
+  {
+   "subject_id": "SYN-0002",
+   "treatment": 1,
+   "mediator": 57.29,
+   "outcome": -19.24,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 43.9
+  },
+  {
+   "subject_id": "SYN-0003",
+   "treatment": 1,
+   "mediator": 52.94,
+   "outcome": -18.33,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 53.4
+  },
+  {
+   "subject_id": "SYN-0004",
+   "treatment": 1,
+   "mediator": 49.04,
+   "outcome": -18.24,
+   "outcome_binary": 1,
+   "age": 66,
+   "severity": 30.8
+  },
+  {
+   "subject_id": "SYN-0005",
+   "treatment": 1,
+   "mediator": 44.14,
+   "outcome": -10.33,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 53.1
+  },
+  {
+   "subject_id": "SYN-0006",
+   "treatment": 0,
+   "mediator": 38.04,
+   "outcome": -10.32,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 51.7
+  },
+  {
+   "subject_id": "SYN-0007",
+   "treatment": 0,
+   "mediator": 41.36,
+   "outcome": -3.71,
+   "outcome_binary": 1,
+   "age": 59,
+   "severity": 66.6
+  },
+  {
+   "subject_id": "SYN-0008",
+   "treatment": 1,
+   "mediator": 47.74,
+   "outcome": -10.94,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 63.4
+  },
+  {
+   "subject_id": "SYN-0009",
+   "treatment": 1,
+   "mediator": 56.01,
+   "outcome": -28.02,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 34.3
+  },
+  {
+   "subject_id": "SYN-0010",
+   "treatment": 1,
+   "mediator": 40.45,
+   "outcome": -6.73,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 45.7
+  },
+  {
+   "subject_id": "SYN-0011",
+   "treatment": 0,
+   "mediator": 33.2,
+   "outcome": 0.71,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 46.3
+  },
+  {
+   "subject_id": "SYN-0012",
+   "treatment": 0,
+   "mediator": 32.36,
+   "outcome": 1.57,
+   "outcome_binary": 1,
+   "age": 64,
+   "severity": 40.4
+  },
+  {
+   "subject_id": "SYN-0013",
+   "treatment": 1,
+   "mediator": 58.87,
+   "outcome": -10.38,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 59.7
+  },
+  {
+   "subject_id": "SYN-0014",
+   "treatment": 1,
+   "mediator": 59.22,
+   "outcome": -11.6,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 74.7
+  },
+  {
+   "subject_id": "SYN-0015",
+   "treatment": 1,
+   "mediator": 49.53,
+   "outcome": -22.99,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 46.8
+  },
+  {
+   "subject_id": "SYN-0016",
+   "treatment": 0,
+   "mediator": 45.95,
+   "outcome": -19.07,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 40.9
+  },
+  {
+   "subject_id": "SYN-0017",
+   "treatment": 1,
+   "mediator": 54.28,
+   "outcome": -15.56,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 50.4
+  },
+  {
+   "subject_id": "SYN-0018",
+   "treatment": 0,
+   "mediator": 46.89,
+   "outcome": -11.75,
+   "outcome_binary": 1,
+   "age": 72,
+   "severity": 42.9
+  },
+  {
+   "subject_id": "SYN-0019",
+   "treatment": 0,
+   "mediator": 34.94,
+   "outcome": 6.79,
+   "outcome_binary": 1,
+   "age": 53,
+   "severity": 69.1
+  },
+  {
+   "subject_id": "SYN-0020",
+   "treatment": 0,
+   "mediator": 51.45,
+   "outcome": -13.24,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 65.1
+  },
+  {
+   "subject_id": "SYN-0021",
+   "treatment": 0,
+   "mediator": 53.06,
+   "outcome": -17.29,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 39.3
+  },
+  {
+   "subject_id": "SYN-0022",
+   "treatment": 1,
+   "mediator": 51.87,
+   "outcome": -13.6,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 46.9
+  },
+  {
+   "subject_id": "SYN-0023",
+   "treatment": 1,
+   "mediator": 51.87,
+   "outcome": -12.59,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 45.3
+  },
+  {
+   "subject_id": "SYN-0024",
+   "treatment": 0,
+   "mediator": 30.63,
+   "outcome": -7.96,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 44.8
+  },
+  {
+   "subject_id": "SYN-0025",
+   "treatment": 1,
+   "mediator": 50.04,
+   "outcome": -8.73,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 60.6
+  },
+  {
+   "subject_id": "SYN-0026",
+   "treatment": 1,
+   "mediator": 58.62,
+   "outcome": -12.86,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 56.1
+  },
+  {
+   "subject_id": "SYN-0027",
+   "treatment": 1,
+   "mediator": 40.84,
+   "outcome": -7.4,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 60.9
+  },
+  {
+   "subject_id": "SYN-0028",
+   "treatment": 1,
+   "mediator": 42.52,
+   "outcome": -10.95,
+   "outcome_binary": 1,
+   "age": 60,
+   "severity": 45.6
+  },
+  {
+   "subject_id": "SYN-0029",
+   "treatment": 1,
+   "mediator": 51.94,
+   "outcome": -19.32,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 50.0
+  },
+  {
+   "subject_id": "SYN-0030",
+   "treatment": 0,
+   "mediator": 41.3,
+   "outcome": 4.38,
+   "outcome_binary": 1,
+   "age": 49,
+   "severity": 65.2
+  },
+  {
+   "subject_id": "SYN-0031",
+   "treatment": 0,
+   "mediator": 51.52,
+   "outcome": -3.49,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 60.5
+  },
+  {
+   "subject_id": "SYN-0032",
+   "treatment": 0,
+   "mediator": 44.17,
+   "outcome": -2.59,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 76.8
+  },
+  {
+   "subject_id": "SYN-0033",
+   "treatment": 1,
+   "mediator": 49.44,
+   "outcome": -9.87,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 53.9
+  },
+  {
+   "subject_id": "SYN-0034",
+   "treatment": 1,
+   "mediator": 53.37,
+   "outcome": -11.5,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 60.8
+  },
+  {
+   "subject_id": "SYN-0035",
+   "treatment": 1,
+   "mediator": 50.06,
+   "outcome": -16.14,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 46.1
+  },
+  {
+   "subject_id": "SYN-0036",
+   "treatment": 1,
+   "mediator": 45.23,
+   "outcome": -15.15,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 44.2
+  },
+  {
+   "subject_id": "SYN-0037",
+   "treatment": 1,
+   "mediator": 42.25,
+   "outcome": -15.05,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 49.7
+  },
+  {
+   "subject_id": "SYN-0038",
+   "treatment": 1,
+   "mediator": 55.08,
+   "outcome": -17.18,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 44.3
+  },
+  {
+   "subject_id": "SYN-0039",
+   "treatment": 1,
+   "mediator": 39.28,
+   "outcome": -19.74,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 44.1
+  },
+  {
+   "subject_id": "SYN-0040",
+   "treatment": 0,
+   "mediator": 46.61,
+   "outcome": -5.69,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 57.7
+  },
+  {
+   "subject_id": "SYN-0041",
+   "treatment": 0,
+   "mediator": 46.89,
+   "outcome": -10.46,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 56.1
+  },
+  {
+   "subject_id": "SYN-0042",
+   "treatment": 0,
+   "mediator": 44.55,
+   "outcome": -9.49,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 53.9
+  },
+  {
+   "subject_id": "SYN-0043",
+   "treatment": 0,
+   "mediator": 39.72,
+   "outcome": -0.35,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 60.3
+  },
+  {
+   "subject_id": "SYN-0044",
+   "treatment": 0,
+   "mediator": 36.03,
+   "outcome": -6.78,
+   "outcome_binary": 1,
+   "age": 58,
+   "severity": 42.0
+  },
+  {
+   "subject_id": "SYN-0045",
+   "treatment": 0,
+   "mediator": 37.03,
+   "outcome": -6.13,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 46.0
+  },
+  {
+   "subject_id": "SYN-0046",
+   "treatment": 1,
+   "mediator": 51.83,
+   "outcome": -15.16,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 52.0
+  },
+  {
+   "subject_id": "SYN-0047",
+   "treatment": 1,
+   "mediator": 53.32,
+   "outcome": -7.68,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 51.7
+  },
+  {
+   "subject_id": "SYN-0048",
+   "treatment": 0,
+   "mediator": 49.84,
+   "outcome": -3.5,
+   "outcome_binary": 1,
+   "age": 35,
+   "severity": 49.5
+  },
+  {
+   "subject_id": "SYN-0049",
+   "treatment": 0,
+   "mediator": 43.61,
+   "outcome": -6.55,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 50.4
+  },
+  {
+   "subject_id": "SYN-0050",
+   "treatment": 0,
+   "mediator": 41.05,
+   "outcome": -9.98,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 57.7
+  },
+  {
+   "subject_id": "SYN-0051",
+   "treatment": 0,
+   "mediator": 53.21,
+   "outcome": -6.22,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 53.9
+  },
+  {
+   "subject_id": "SYN-0052",
+   "treatment": 1,
+   "mediator": 44.1,
+   "outcome": -13.41,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 49.7
+  },
+  {
+   "subject_id": "SYN-0053",
+   "treatment": 0,
+   "mediator": 46.1,
+   "outcome": -12.25,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 48.5
+  },
+  {
+   "subject_id": "SYN-0054",
+   "treatment": 1,
+   "mediator": 52.09,
+   "outcome": -8.44,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 36.1
+  },
+  {
+   "subject_id": "SYN-0055",
+   "treatment": 1,
+   "mediator": 53.06,
+   "outcome": -14.29,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 47.1
+  },
+  {
+   "subject_id": "SYN-0056",
+   "treatment": 1,
+   "mediator": 52.78,
+   "outcome": -10.69,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 59.5
+  },
+  {
+   "subject_id": "SYN-0057",
+   "treatment": 0,
+   "mediator": 25.9,
+   "outcome": -14.07,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 31.3
+  },
+  {
+   "subject_id": "SYN-0058",
+   "treatment": 1,
+   "mediator": 49.8,
+   "outcome": -19.26,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 27.4
+  },
+  {
+   "subject_id": "SYN-0059",
+   "treatment": 0,
+   "mediator": 62.32,
+   "outcome": -17.8,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 69.2
+  },
+  {
+   "subject_id": "SYN-0060",
+   "treatment": 1,
+   "mediator": 48.86,
+   "outcome": -12.28,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 46.4
+  },
+  {
+   "subject_id": "SYN-0061",
+   "treatment": 0,
+   "mediator": 48.34,
+   "outcome": -4.73,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 52.6
+  },
+  {
+   "subject_id": "SYN-0062",
+   "treatment": 0,
+   "mediator": 33.33,
+   "outcome": 0.68,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 38.8
+  },
+  {
+   "subject_id": "SYN-0063",
+   "treatment": 0,
+   "mediator": 56.5,
+   "outcome": -13.77,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 47.4
+  },
+  {
+   "subject_id": "SYN-0064",
+   "treatment": 0,
+   "mediator": 40.46,
+   "outcome": 0.52,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 52.7
+  },
+  {
+   "subject_id": "SYN-0065",
+   "treatment": 1,
+   "mediator": 59.74,
+   "outcome": -11.85,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 57.5
+  },
+  {
+   "subject_id": "SYN-0066",
+   "treatment": 1,
+   "mediator": 43.54,
+   "outcome": -6.11,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 43.9
+  },
+  {
+   "subject_id": "SYN-0067",
+   "treatment": 0,
+   "mediator": 53.47,
+   "outcome": -15.1,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 47.6
+  },
+  {
+   "subject_id": "SYN-0068",
+   "treatment": 1,
+   "mediator": 57.28,
+   "outcome": -13.93,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 49.1
+  },
+  {
+   "subject_id": "SYN-0069",
+   "treatment": 0,
+   "mediator": 46.01,
+   "outcome": 1.1,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 60.5
+  },
+  {
+   "subject_id": "SYN-0070",
+   "treatment": 1,
+   "mediator": 59.09,
+   "outcome": -18.68,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 54.3
+  },
+  {
+   "subject_id": "SYN-0071",
+   "treatment": 0,
+   "mediator": 47.85,
+   "outcome": 4.18,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 46.5
+  },
+  {
+   "subject_id": "SYN-0072",
+   "treatment": 1,
+   "mediator": 53.04,
+   "outcome": -24.58,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 46.2
+  },
+  {
+   "subject_id": "SYN-0073",
+   "treatment": 0,
+   "mediator": 43.59,
+   "outcome": 3.34,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 75.2
+  },
+  {
+   "subject_id": "SYN-0074",
+   "treatment": 1,
+   "mediator": 50.3,
+   "outcome": -17.81,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 55.8
+  },
+  {
+   "subject_id": "SYN-0075",
+   "treatment": 1,
+   "mediator": 45.89,
+   "outcome": -15.03,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 50.4
+  },
+  {
+   "subject_id": "SYN-0076",
+   "treatment": 0,
+   "mediator": 31.66,
+   "outcome": -2.45,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 33.3
+  },
+  {
+   "subject_id": "SYN-0077",
+   "treatment": 0,
+   "mediator": 42.99,
+   "outcome": -2.55,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 58.9
+  },
+  {
+   "subject_id": "SYN-0078",
+   "treatment": 1,
+   "mediator": 62.32,
+   "outcome": -20.16,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 46.2
+  },
+  {
+   "subject_id": "SYN-0079",
+   "treatment": 0,
+   "mediator": 41.47,
+   "outcome": -7.82,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 41.0
+  },
+  {
+   "subject_id": "SYN-0080",
+   "treatment": 0,
+   "mediator": 46.03,
+   "outcome": -0.49,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 62.2
+  },
+  {
+   "subject_id": "SYN-0081",
+   "treatment": 1,
+   "mediator": 52.69,
+   "outcome": -14.05,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 50.0
+  },
+  {
+   "subject_id": "SYN-0082",
+   "treatment": 1,
+   "mediator": 44.45,
+   "outcome": -15.17,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 55.2
+  },
+  {
+   "subject_id": "SYN-0083",
+   "treatment": 0,
+   "mediator": 43.12,
+   "outcome": -3.16,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 52.8
+  },
+  {
+   "subject_id": "SYN-0084",
+   "treatment": 0,
+   "mediator": 46.52,
+   "outcome": -17.9,
+   "outcome_binary": 0,
+   "age": 67,
+   "severity": 53.5
+  },
+  {
+   "subject_id": "SYN-0085",
+   "treatment": 0,
+   "mediator": 45.02,
+   "outcome": -5.78,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 52.6
+  },
+  {
+   "subject_id": "SYN-0086",
+   "treatment": 1,
+   "mediator": 63.08,
+   "outcome": -13.96,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 69.7
+  },
+  {
+   "subject_id": "SYN-0087",
+   "treatment": 0,
+   "mediator": 42.94,
+   "outcome": -7.97,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 54.0
+  },
+  {
+   "subject_id": "SYN-0088",
+   "treatment": 0,
+   "mediator": 44.64,
+   "outcome": -15.32,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 28.6
+  },
+  {
+   "subject_id": "SYN-0089",
+   "treatment": 1,
+   "mediator": 50.52,
+   "outcome": -29.46,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 53.1
+  },
+  {
+   "subject_id": "SYN-0090",
+   "treatment": 1,
+   "mediator": 59.96,
+   "outcome": -7.06,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 68.1
+  },
+  {
+   "subject_id": "SYN-0091",
+   "treatment": 1,
+   "mediator": 54.35,
+   "outcome": -17.73,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 52.0
+  },
+  {
+   "subject_id": "SYN-0092",
+   "treatment": 1,
+   "mediator": 58.98,
+   "outcome": -16.89,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 54.3
+  },
+  {
+   "subject_id": "SYN-0093",
+   "treatment": 0,
+   "mediator": 40.7,
+   "outcome": -7.89,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 73.1
+  },
+  {
+   "subject_id": "SYN-0094",
+   "treatment": 0,
+   "mediator": 41.44,
+   "outcome": -11.27,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 50.0
+  },
+  {
+   "subject_id": "SYN-0095",
+   "treatment": 1,
+   "mediator": 52.01,
+   "outcome": -14.86,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 74.5
+  },
+  {
+   "subject_id": "SYN-0096",
+   "treatment": 0,
+   "mediator": 43.47,
+   "outcome": -10.86,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 46.0
+  },
+  {
+   "subject_id": "SYN-0097",
+   "treatment": 1,
+   "mediator": 51.04,
+   "outcome": -11.83,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 58.7
+  },
+  {
+   "subject_id": "SYN-0098",
+   "treatment": 1,
+   "mediator": 47.11,
+   "outcome": -12.16,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 45.0
+  },
+  {
+   "subject_id": "SYN-0099",
+   "treatment": 1,
+   "mediator": 46.33,
+   "outcome": -22.43,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 35.8
+  },
+  {
+   "subject_id": "SYN-0100",
+   "treatment": 0,
+   "mediator": 42.83,
+   "outcome": -4.97,
+   "outcome_binary": 1,
+   "age": 46,
+   "severity": 33.9
+  },
+  {
+   "subject_id": "SYN-0101",
+   "treatment": 1,
+   "mediator": 42.38,
+   "outcome": -11.48,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 40.2
+  },
+  {
+   "subject_id": "SYN-0102",
+   "treatment": 1,
+   "mediator": 56.26,
+   "outcome": -8.3,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 59.4
+  },
+  {
+   "subject_id": "SYN-0103",
+   "treatment": 1,
+   "mediator": 46.96,
+   "outcome": -5.19,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 49.8
+  },
+  {
+   "subject_id": "SYN-0104",
+   "treatment": 1,
+   "mediator": 52.96,
+   "outcome": -15.14,
+   "outcome_binary": 0,
+   "age": 67,
+   "severity": 60.0
+  },
+  {
+   "subject_id": "SYN-0105",
+   "treatment": 0,
+   "mediator": 47.07,
+   "outcome": -13.73,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 49.4
+  },
+  {
+   "subject_id": "SYN-0106",
+   "treatment": 0,
+   "mediator": 40.42,
+   "outcome": -10.54,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 50.8
+  },
+  {
+   "subject_id": "SYN-0107",
+   "treatment": 0,
+   "mediator": 23.67,
+   "outcome": -3.43,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 34.5
+  },
+  {
+   "subject_id": "SYN-0108",
+   "treatment": 1,
+   "mediator": 58.69,
+   "outcome": -20.0,
+   "outcome_binary": 0,
+   "age": 67,
+   "severity": 56.7
+  },
+  {
+   "subject_id": "SYN-0109",
+   "treatment": 1,
+   "mediator": 51.69,
+   "outcome": -11.77,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 49.2
+  },
+  {
+   "subject_id": "SYN-0110",
+   "treatment": 0,
+   "mediator": 43.2,
+   "outcome": -1.43,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 64.5
+  },
+  {
+   "subject_id": "SYN-0111",
+   "treatment": 1,
+   "mediator": 52.35,
+   "outcome": -16.93,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 44.2
+  },
+  {
+   "subject_id": "SYN-0112",
+   "treatment": 1,
+   "mediator": 64.32,
+   "outcome": -24.84,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 48.6
+  },
+  {
+   "subject_id": "SYN-0113",
+   "treatment": 0,
+   "mediator": 45.92,
+   "outcome": -1.84,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 46.8
+  },
+  {
+   "subject_id": "SYN-0114",
+   "treatment": 0,
+   "mediator": 47.3,
+   "outcome": -17.52,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 45.0
+  },
+  {
+   "subject_id": "SYN-0115",
+   "treatment": 0,
+   "mediator": 33.88,
+   "outcome": -15.51,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 33.9
+  },
+  {
+   "subject_id": "SYN-0116",
+   "treatment": 1,
+   "mediator": 56.21,
+   "outcome": -11.3,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 59.3
+  },
+  {
+   "subject_id": "SYN-0117",
+   "treatment": 0,
+   "mediator": 34.7,
+   "outcome": -9.03,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 40.7
+  },
+  {
+   "subject_id": "SYN-0118",
+   "treatment": 0,
+   "mediator": 49.38,
+   "outcome": -10.04,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 56.2
+  },
+  {
+   "subject_id": "SYN-0119",
+   "treatment": 0,
+   "mediator": 45.69,
+   "outcome": -17.02,
+   "outcome_binary": 1,
+   "age": 44,
+   "severity": 38.6
+  },
+  {
+   "subject_id": "SYN-0120",
+   "treatment": 1,
+   "mediator": 58.28,
+   "outcome": -16.24,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 46.5
+  },
+  {
+   "subject_id": "SYN-0121",
+   "treatment": 1,
+   "mediator": 56.23,
+   "outcome": -24.1,
+   "outcome_binary": 0,
+   "age": 43,
+   "severity": 42.7
+  },
+  {
+   "subject_id": "SYN-0122",
+   "treatment": 1,
+   "mediator": 49.61,
+   "outcome": -20.93,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 51.5
+  },
+  {
+   "subject_id": "SYN-0123",
+   "treatment": 0,
+   "mediator": 44.93,
+   "outcome": -2.39,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 57.6
+  },
+  {
+   "subject_id": "SYN-0124",
+   "treatment": 1,
+   "mediator": 42.79,
+   "outcome": -10.04,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 49.8
+  },
+  {
+   "subject_id": "SYN-0125",
+   "treatment": 1,
+   "mediator": 56.95,
+   "outcome": -35.53,
+   "outcome_binary": 1,
+   "age": 38,
+   "severity": 34.0
+  },
+  {
+   "subject_id": "SYN-0126",
+   "treatment": 0,
+   "mediator": 44.67,
+   "outcome": 1.14,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 63.3
+  },
+  {
+   "subject_id": "SYN-0127",
+   "treatment": 0,
+   "mediator": 40.97,
+   "outcome": -7.26,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0128",
+   "treatment": 1,
+   "mediator": 49.12,
+   "outcome": -10.27,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 59.3
+  },
+  {
+   "subject_id": "SYN-0129",
+   "treatment": 0,
+   "mediator": 33.51,
+   "outcome": -7.82,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 43.5
+  },
+  {
+   "subject_id": "SYN-0130",
+   "treatment": 0,
+   "mediator": 40.91,
+   "outcome": -24.23,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 34.6
+  },
+  {
+   "subject_id": "SYN-0131",
+   "treatment": 1,
+   "mediator": 38.67,
+   "outcome": -13.44,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 59.0
+  },
+  {
+   "subject_id": "SYN-0132",
+   "treatment": 1,
+   "mediator": 49.13,
+   "outcome": -17.6,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 28.9
+  },
+  {
+   "subject_id": "SYN-0133",
+   "treatment": 0,
+   "mediator": 48.89,
+   "outcome": -11.51,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 57.1
+  },
+  {
+   "subject_id": "SYN-0134",
+   "treatment": 1,
+   "mediator": 58.96,
+   "outcome": -22.14,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 49.2
+  },
+  {
+   "subject_id": "SYN-0135",
+   "treatment": 0,
+   "mediator": 44.71,
+   "outcome": -10.49,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 49.1
+  },
+  {
+   "subject_id": "SYN-0136",
+   "treatment": 0,
+   "mediator": 48.53,
+   "outcome": -5.62,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 54.2
+  },
+  {
+   "subject_id": "SYN-0137",
+   "treatment": 0,
+   "mediator": 42.5,
+   "outcome": -8.12,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 67.0
+  },
+  {
+   "subject_id": "SYN-0138",
+   "treatment": 1,
+   "mediator": 41.59,
+   "outcome": -9.89,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 44.5
+  },
+  {
+   "subject_id": "SYN-0139",
+   "treatment": 0,
+   "mediator": 36.81,
+   "outcome": -5.04,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 56.0
+  },
+  {
+   "subject_id": "SYN-0140",
+   "treatment": 0,
+   "mediator": 41.61,
+   "outcome": -3.17,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 43.0
+  },
+  {
+   "subject_id": "SYN-0141",
+   "treatment": 0,
+   "mediator": 36.47,
+   "outcome": -7.12,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 40.8
+  },
+  {
+   "subject_id": "SYN-0142",
+   "treatment": 1,
+   "mediator": 39.81,
+   "outcome": -8.31,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 37.6
+  },
+  {
+   "subject_id": "SYN-0143",
+   "treatment": 1,
+   "mediator": 53.43,
+   "outcome": -22.09,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 54.8
+  },
+  {
+   "subject_id": "SYN-0144",
+   "treatment": 1,
+   "mediator": 51.6,
+   "outcome": -14.17,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 63.3
+  },
+  {
+   "subject_id": "SYN-0145",
+   "treatment": 1,
+   "mediator": 45.23,
+   "outcome": -17.46,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 25.3
+  },
+  {
+   "subject_id": "SYN-0146",
+   "treatment": 0,
+   "mediator": 43.8,
+   "outcome": -6.09,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 43.3
+  },
+  {
+   "subject_id": "SYN-0147",
+   "treatment": 1,
+   "mediator": 54.06,
+   "outcome": -15.78,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 45.7
+  },
+  {
+   "subject_id": "SYN-0148",
+   "treatment": 1,
+   "mediator": 40.0,
+   "outcome": -10.86,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0149",
+   "treatment": 1,
+   "mediator": 50.95,
+   "outcome": -4.18,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 54.6
+  },
+  {
+   "subject_id": "SYN-0150",
+   "treatment": 0,
+   "mediator": 53.5,
+   "outcome": -12.98,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 61.9
+  },
+  {
+   "subject_id": "SYN-0151",
+   "treatment": 0,
+   "mediator": 35.84,
+   "outcome": 0.43,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 48.8
+  },
+  {
+   "subject_id": "SYN-0152",
+   "treatment": 1,
+   "mediator": 49.74,
+   "outcome": -12.65,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 60.4
+  },
+  {
+   "subject_id": "SYN-0153",
+   "treatment": 0,
+   "mediator": 38.0,
+   "outcome": -4.92,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 57.9
+  },
+  {
+   "subject_id": "SYN-0154",
+   "treatment": 0,
+   "mediator": 30.53,
+   "outcome": -2.82,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 47.2
+  },
+  {
+   "subject_id": "SYN-0155",
+   "treatment": 1,
+   "mediator": 51.55,
+   "outcome": -8.71,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 55.9
+  },
+  {
+   "subject_id": "SYN-0156",
+   "treatment": 0,
+   "mediator": 34.77,
+   "outcome": -6.39,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 50.6
+  },
+  {
+   "subject_id": "SYN-0157",
+   "treatment": 0,
+   "mediator": 37.18,
+   "outcome": -10.21,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 51.2
+  },
+  {
+   "subject_id": "SYN-0158",
+   "treatment": 0,
+   "mediator": 34.9,
+   "outcome": -5.5,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 48.3
+  },
+  {
+   "subject_id": "SYN-0159",
+   "treatment": 1,
+   "mediator": 48.25,
+   "outcome": -11.9,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 54.7
+  },
+  {
+   "subject_id": "SYN-0160",
+   "treatment": 1,
+   "mediator": 37.01,
+   "outcome": -10.01,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 31.9
+  },
+  {
+   "subject_id": "SYN-0161",
+   "treatment": 1,
+   "mediator": 64.91,
+   "outcome": -24.62,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 37.7
+  },
+  {
+   "subject_id": "SYN-0162",
+   "treatment": 0,
+   "mediator": 55.04,
+   "outcome": -15.06,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 69.1
+  },
+  {
+   "subject_id": "SYN-0163",
+   "treatment": 0,
+   "mediator": 43.35,
+   "outcome": -1.11,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 59.9
+  },
+  {
+   "subject_id": "SYN-0164",
+   "treatment": 0,
+   "mediator": 39.3,
+   "outcome": -10.27,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 60.0
+  },
+  {
+   "subject_id": "SYN-0165",
+   "treatment": 1,
+   "mediator": 67.21,
+   "outcome": -13.86,
+   "outcome_binary": 1,
+   "age": 59,
+   "severity": 48.7
+  },
+  {
+   "subject_id": "SYN-0166",
+   "treatment": 1,
+   "mediator": 55.65,
+   "outcome": -18.51,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 40.4
+  },
+  {
+   "subject_id": "SYN-0167",
+   "treatment": 0,
+   "mediator": 43.15,
+   "outcome": -12.2,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 52.5
+  },
+  {
+   "subject_id": "SYN-0168",
+   "treatment": 0,
+   "mediator": 49.57,
+   "outcome": -14.9,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 51.2
+  },
+  {
+   "subject_id": "SYN-0169",
+   "treatment": 0,
+   "mediator": 43.32,
+   "outcome": -8.38,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 61.6
+  },
+  {
+   "subject_id": "SYN-0170",
+   "treatment": 1,
+   "mediator": 43.61,
+   "outcome": -9.35,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 53.7
+  },
+  {
+   "subject_id": "SYN-0171",
+   "treatment": 1,
+   "mediator": 55.43,
+   "outcome": -7.25,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 56.8
+  },
+  {
+   "subject_id": "SYN-0172",
+   "treatment": 1,
+   "mediator": 52.02,
+   "outcome": -11.23,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 48.1
+  },
+  {
+   "subject_id": "SYN-0173",
+   "treatment": 1,
+   "mediator": 56.12,
+   "outcome": -22.95,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 35.2
+  },
+  {
+   "subject_id": "SYN-0174",
+   "treatment": 0,
+   "mediator": 48.27,
+   "outcome": -9.79,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 50.7
+  },
+  {
+   "subject_id": "SYN-0175",
+   "treatment": 0,
+   "mediator": 33.49,
+   "outcome": -7.17,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 42.6
+  },
+  {
+   "subject_id": "SYN-0176",
+   "treatment": 1,
+   "mediator": 56.58,
+   "outcome": -12.58,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0177",
+   "treatment": 1,
+   "mediator": 36.85,
+   "outcome": -5.77,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 42.1
+  },
+  {
+   "subject_id": "SYN-0178",
+   "treatment": 1,
+   "mediator": 56.73,
+   "outcome": -15.16,
+   "outcome_binary": 1,
+   "age": 53,
+   "severity": 65.4
+  },
+  {
+   "subject_id": "SYN-0179",
+   "treatment": 1,
+   "mediator": 51.46,
+   "outcome": -12.06,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 42.8
+  },
+  {
+   "subject_id": "SYN-0180",
+   "treatment": 1,
+   "mediator": 42.82,
+   "outcome": -13.39,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 44.3
+  },
+  {
+   "subject_id": "SYN-0181",
+   "treatment": 1,
+   "mediator": 54.09,
+   "outcome": -11.95,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0182",
+   "treatment": 0,
+   "mediator": 37.64,
+   "outcome": 8.16,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 52.4
+  },
+  {
+   "subject_id": "SYN-0183",
+   "treatment": 0,
+   "mediator": 28.66,
+   "outcome": -4.85,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 30.7
+  },
+  {
+   "subject_id": "SYN-0184",
+   "treatment": 1,
+   "mediator": 53.82,
+   "outcome": -15.49,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 46.0
+  },
+  {
+   "subject_id": "SYN-0185",
+   "treatment": 1,
+   "mediator": 48.1,
+   "outcome": -10.78,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 51.5
+  },
+  {
+   "subject_id": "SYN-0186",
+   "treatment": 1,
+   "mediator": 59.57,
+   "outcome": -9.37,
+   "outcome_binary": 1,
+   "age": 54,
+   "severity": 61.2
+  },
+  {
+   "subject_id": "SYN-0187",
+   "treatment": 1,
+   "mediator": 58.77,
+   "outcome": -23.07,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 49.0
+  },
+  {
+   "subject_id": "SYN-0188",
+   "treatment": 0,
+   "mediator": 57.66,
+   "outcome": -2.47,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 60.4
+  },
+  {
+   "subject_id": "SYN-0189",
+   "treatment": 0,
+   "mediator": 45.23,
+   "outcome": 3.38,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 54.9
+  },
+  {
+   "subject_id": "SYN-0190",
+   "treatment": 0,
+   "mediator": 45.62,
+   "outcome": -15.58,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 35.9
+  },
+  {
+   "subject_id": "SYN-0191",
+   "treatment": 0,
+   "mediator": 30.81,
+   "outcome": -4.65,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 38.0
+  },
+  {
+   "subject_id": "SYN-0192",
+   "treatment": 1,
+   "mediator": 35.69,
+   "outcome": -9.56,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 43.5
+  },
+  {
+   "subject_id": "SYN-0193",
+   "treatment": 0,
+   "mediator": 36.24,
+   "outcome": -6.25,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 47.8
+  },
+  {
+   "subject_id": "SYN-0194",
+   "treatment": 1,
+   "mediator": 43.53,
+   "outcome": -8.89,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 53.3
+  },
+  {
+   "subject_id": "SYN-0195",
+   "treatment": 1,
+   "mediator": 56.06,
+   "outcome": -19.46,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 77.5
+  },
+  {
+   "subject_id": "SYN-0196",
+   "treatment": 0,
+   "mediator": 33.48,
+   "outcome": -8.32,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 42.5
+  },
+  {
+   "subject_id": "SYN-0197",
+   "treatment": 0,
+   "mediator": 28.21,
+   "outcome": -1.03,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 49.8
+  },
+  {
+   "subject_id": "SYN-0198",
+   "treatment": 1,
+   "mediator": 43.05,
+   "outcome": -17.27,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 47.1
+  },
+  {
+   "subject_id": "SYN-0199",
+   "treatment": 1,
+   "mediator": 51.21,
+   "outcome": -8.38,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 50.6
+  },
+  {
+   "subject_id": "SYN-0200",
+   "treatment": 0,
+   "mediator": 35.92,
+   "outcome": -0.81,
+   "outcome_binary": 1,
+   "age": 71,
+   "severity": 48.5
+  },
+  {
+   "subject_id": "SYN-0201",
+   "treatment": 0,
+   "mediator": 48.23,
+   "outcome": -9.96,
+   "outcome_binary": 1,
+   "age": 37,
+   "severity": 60.1
+  },
+  {
+   "subject_id": "SYN-0202",
+   "treatment": 1,
+   "mediator": 64.37,
+   "outcome": -11.32,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 63.4
+  },
+  {
+   "subject_id": "SYN-0203",
+   "treatment": 1,
+   "mediator": 48.68,
+   "outcome": -18.49,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 33.1
+  },
+  {
+   "subject_id": "SYN-0204",
+   "treatment": 0,
+   "mediator": 35.51,
+   "outcome": -2.71,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 42.6
+  },
+  {
+   "subject_id": "SYN-0205",
+   "treatment": 1,
+   "mediator": 62.56,
+   "outcome": -18.33,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 39.9
+  },
+  {
+   "subject_id": "SYN-0206",
+   "treatment": 0,
+   "mediator": 50.64,
+   "outcome": -8.71,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 32.9
+  },
+  {
+   "subject_id": "SYN-0207",
+   "treatment": 1,
+   "mediator": 46.7,
+   "outcome": -12.43,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 49.9
+  },
+  {
+   "subject_id": "SYN-0208",
+   "treatment": 0,
+   "mediator": 40.23,
+   "outcome": 1.68,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 52.1
+  },
+  {
+   "subject_id": "SYN-0209",
+   "treatment": 1,
+   "mediator": 45.98,
+   "outcome": -16.64,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 46.5
+  },
+  {
+   "subject_id": "SYN-0210",
+   "treatment": 0,
+   "mediator": 41.31,
+   "outcome": -0.09,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 57.7
+  },
+  {
+   "subject_id": "SYN-0211",
+   "treatment": 1,
+   "mediator": 54.77,
+   "outcome": -1.7,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 49.9
+  },
+  {
+   "subject_id": "SYN-0212",
+   "treatment": 0,
+   "mediator": 44.67,
+   "outcome": -4.87,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 49.3
+  },
+  {
+   "subject_id": "SYN-0213",
+   "treatment": 1,
+   "mediator": 47.47,
+   "outcome": -7.3,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 53.8
+  },
+  {
+   "subject_id": "SYN-0214",
+   "treatment": 0,
+   "mediator": 55.01,
+   "outcome": -13.67,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 56.6
+  },
+  {
+   "subject_id": "SYN-0215",
+   "treatment": 1,
+   "mediator": 47.4,
+   "outcome": -6.01,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 64.5
+  },
+  {
+   "subject_id": "SYN-0216",
+   "treatment": 1,
+   "mediator": 53.36,
+   "outcome": -20.74,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 44.1
+  },
+  {
+   "subject_id": "SYN-0217",
+   "treatment": 0,
+   "mediator": 42.85,
+   "outcome": -8.54,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 48.0
+  },
+  {
+   "subject_id": "SYN-0218",
+   "treatment": 0,
+   "mediator": 37.66,
+   "outcome": -2.15,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 33.1
+  },
+  {
+   "subject_id": "SYN-0219",
+   "treatment": 1,
+   "mediator": 57.84,
+   "outcome": -15.14,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 44.4
+  },
+  {
+   "subject_id": "SYN-0220",
+   "treatment": 1,
+   "mediator": 53.89,
+   "outcome": -25.26,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 48.1
+  },
+  {
+   "subject_id": "SYN-0221",
+   "treatment": 0,
+   "mediator": 43.82,
+   "outcome": -0.18,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 43.4
+  },
+  {
+   "subject_id": "SYN-0222",
+   "treatment": 1,
+   "mediator": 54.28,
+   "outcome": -7.21,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 49.9
+  },
+  {
+   "subject_id": "SYN-0223",
+   "treatment": 1,
+   "mediator": 35.95,
+   "outcome": -7.91,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 52.9
+  },
+  {
+   "subject_id": "SYN-0224",
+   "treatment": 0,
+   "mediator": 29.01,
+   "outcome": 5.17,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 34.0
+  },
+  {
+   "subject_id": "SYN-0225",
+   "treatment": 0,
+   "mediator": 43.85,
+   "outcome": -13.68,
+   "outcome_binary": 1,
+   "age": 46,
+   "severity": 51.5
+  },
+  {
+   "subject_id": "SYN-0226",
+   "treatment": 0,
+   "mediator": 50.34,
+   "outcome": -14.79,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 59.3
+  },
+  {
+   "subject_id": "SYN-0227",
+   "treatment": 1,
+   "mediator": 50.94,
+   "outcome": -14.13,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 60.0
+  },
+  {
+   "subject_id": "SYN-0228",
+   "treatment": 0,
+   "mediator": 39.55,
+   "outcome": -8.08,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 55.2
+  },
+  {
+   "subject_id": "SYN-0229",
+   "treatment": 1,
+   "mediator": 60.76,
+   "outcome": -18.06,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 55.7
+  },
+  {
+   "subject_id": "SYN-0230",
+   "treatment": 0,
+   "mediator": 40.63,
+   "outcome": -2.65,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 41.4
+  },
+  {
+   "subject_id": "SYN-0231",
+   "treatment": 0,
+   "mediator": 37.59,
+   "outcome": -12.84,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 42.9
+  },
+  {
+   "subject_id": "SYN-0232",
+   "treatment": 1,
+   "mediator": 49.44,
+   "outcome": -11.17,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 47.1
+  },
+  {
+   "subject_id": "SYN-0233",
+   "treatment": 1,
+   "mediator": 45.38,
+   "outcome": -24.42,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 49.4
+  },
+  {
+   "subject_id": "SYN-0234",
+   "treatment": 0,
+   "mediator": 43.14,
+   "outcome": -1.6,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 58.9
+  },
+  {
+   "subject_id": "SYN-0235",
+   "treatment": 1,
+   "mediator": 50.12,
+   "outcome": -17.74,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 41.1
+  },
+  {
+   "subject_id": "SYN-0236",
+   "treatment": 1,
+   "mediator": 45.04,
+   "outcome": -13.25,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 59.0
+  },
+  {
+   "subject_id": "SYN-0237",
+   "treatment": 1,
+   "mediator": 56.03,
+   "outcome": -17.34,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 67.3
+  },
+  {
+   "subject_id": "SYN-0238",
+   "treatment": 0,
+   "mediator": 44.31,
+   "outcome": 6.18,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 44.5
+  },
+  {
+   "subject_id": "SYN-0239",
+   "treatment": 1,
+   "mediator": 56.16,
+   "outcome": -8.36,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 58.8
+  },
+  {
+   "subject_id": "SYN-0240",
+   "treatment": 0,
+   "mediator": 46.51,
+   "outcome": -11.31,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 48.9
+  },
+  {
+   "subject_id": "SYN-0241",
+   "treatment": 0,
+   "mediator": 36.41,
+   "outcome": -9.13,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 56.1
+  },
+  {
+   "subject_id": "SYN-0242",
+   "treatment": 0,
+   "mediator": 56.59,
+   "outcome": -4.85,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 65.9
+  },
+  {
+   "subject_id": "SYN-0243",
+   "treatment": 1,
+   "mediator": 61.2,
+   "outcome": -19.85,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 43.9
+  },
+  {
+   "subject_id": "SYN-0244",
+   "treatment": 0,
+   "mediator": 33.7,
+   "outcome": -7.78,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 32.7
+  },
+  {
+   "subject_id": "SYN-0245",
+   "treatment": 0,
+   "mediator": 47.51,
+   "outcome": -2.45,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 56.7
+  },
+  {
+   "subject_id": "SYN-0246",
+   "treatment": 1,
+   "mediator": 55.01,
+   "outcome": -14.65,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 46.7
+  },
+  {
+   "subject_id": "SYN-0247",
+   "treatment": 1,
+   "mediator": 61.12,
+   "outcome": -18.21,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 54.0
+  },
+  {
+   "subject_id": "SYN-0248",
+   "treatment": 1,
+   "mediator": 60.92,
+   "outcome": -17.5,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 58.3
+  },
+  {
+   "subject_id": "SYN-0249",
+   "treatment": 0,
+   "mediator": 44.28,
+   "outcome": -9.23,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 51.4
+  },
+  {
+   "subject_id": "SYN-0250",
+   "treatment": 1,
+   "mediator": 55.88,
+   "outcome": -9.61,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 38.5
+  },
+  {
+   "subject_id": "SYN-0251",
+   "treatment": 1,
+   "mediator": 49.02,
+   "outcome": -15.55,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 40.6
+  },
+  {
+   "subject_id": "SYN-0252",
+   "treatment": 0,
+   "mediator": 48.8,
+   "outcome": -11.32,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 67.3
+  },
+  {
+   "subject_id": "SYN-0253",
+   "treatment": 0,
+   "mediator": 40.79,
+   "outcome": -11.56,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 50.0
+  },
+  {
+   "subject_id": "SYN-0254",
+   "treatment": 1,
+   "mediator": 42.72,
+   "outcome": -11.87,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 41.5
+  },
+  {
+   "subject_id": "SYN-0255",
+   "treatment": 0,
+   "mediator": 36.6,
+   "outcome": -13.9,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 45.3
+  },
+  {
+   "subject_id": "SYN-0256",
+   "treatment": 0,
+   "mediator": 36.59,
+   "outcome": -4.79,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 43.1
+  },
+  {
+   "subject_id": "SYN-0257",
+   "treatment": 0,
+   "mediator": 43.99,
+   "outcome": -7.52,
+   "outcome_binary": 1,
+   "age": 46,
+   "severity": 43.7
+  },
+  {
+   "subject_id": "SYN-0258",
+   "treatment": 1,
+   "mediator": 44.46,
+   "outcome": -12.08,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 45.9
+  },
+  {
+   "subject_id": "SYN-0259",
+   "treatment": 0,
+   "mediator": 48.37,
+   "outcome": -1.55,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 57.9
+  },
+  {
+   "subject_id": "SYN-0260",
+   "treatment": 1,
+   "mediator": 47.31,
+   "outcome": -19.5,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 57.5
+  },
+  {
+   "subject_id": "SYN-0261",
+   "treatment": 0,
+   "mediator": 36.65,
+   "outcome": -2.21,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 47.1
+  },
+  {
+   "subject_id": "SYN-0262",
+   "treatment": 1,
+   "mediator": 50.03,
+   "outcome": -18.3,
+   "outcome_binary": 0,
+   "age": 37,
+   "severity": 35.0
+  },
+  {
+   "subject_id": "SYN-0263",
+   "treatment": 1,
+   "mediator": 51.93,
+   "outcome": -12.61,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0264",
+   "treatment": 1,
+   "mediator": 48.52,
+   "outcome": -10.36,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 51.0
+  },
+  {
+   "subject_id": "SYN-0265",
+   "treatment": 0,
+   "mediator": 39.28,
+   "outcome": -6.97,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 42.9
+  },
+  {
+   "subject_id": "SYN-0266",
+   "treatment": 0,
+   "mediator": 30.0,
+   "outcome": -2.85,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 53.2
+  },
+  {
+   "subject_id": "SYN-0267",
+   "treatment": 1,
+   "mediator": 50.93,
+   "outcome": -13.73,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 64.0
+  },
+  {
+   "subject_id": "SYN-0268",
+   "treatment": 1,
+   "mediator": 56.15,
+   "outcome": -21.09,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 41.9
+  },
+  {
+   "subject_id": "SYN-0269",
+   "treatment": 0,
+   "mediator": 52.5,
+   "outcome": -9.39,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 53.9
+  },
+  {
+   "subject_id": "SYN-0270",
+   "treatment": 0,
+   "mediator": 43.37,
+   "outcome": -9.19,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 49.6
+  },
+  {
+   "subject_id": "SYN-0271",
+   "treatment": 0,
+   "mediator": 32.05,
+   "outcome": 0.44,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 64.4
+  },
+  {
+   "subject_id": "SYN-0272",
+   "treatment": 0,
+   "mediator": 46.22,
+   "outcome": -1.69,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 65.4
+  },
+  {
+   "subject_id": "SYN-0273",
+   "treatment": 1,
+   "mediator": 40.24,
+   "outcome": -13.93,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 39.7
+  },
+  {
+   "subject_id": "SYN-0274",
+   "treatment": 1,
+   "mediator": 50.71,
+   "outcome": -14.77,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 42.8
+  },
+  {
+   "subject_id": "SYN-0275",
+   "treatment": 1,
+   "mediator": 39.21,
+   "outcome": -11.73,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 44.3
+  },
+  {
+   "subject_id": "SYN-0276",
+   "treatment": 1,
+   "mediator": 58.71,
+   "outcome": -4.05,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 64.8
+  },
+  {
+   "subject_id": "SYN-0277",
+   "treatment": 0,
+   "mediator": 36.99,
+   "outcome": 4.17,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 54.6
+  },
+  {
+   "subject_id": "SYN-0278",
+   "treatment": 1,
+   "mediator": 56.28,
+   "outcome": -10.49,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 71.7
+  },
+  {
+   "subject_id": "SYN-0279",
+   "treatment": 0,
+   "mediator": 53.57,
+   "outcome": -10.08,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 47.8
+  },
+  {
+   "subject_id": "SYN-0280",
+   "treatment": 1,
+   "mediator": 58.61,
+   "outcome": -10.4,
+   "outcome_binary": 0,
+   "age": 45,
+   "severity": 40.2
+  },
+  {
+   "subject_id": "SYN-0281",
+   "treatment": 0,
+   "mediator": 57.27,
+   "outcome": -11.07,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 50.7
+  },
+  {
+   "subject_id": "SYN-0282",
+   "treatment": 1,
+   "mediator": 64.87,
+   "outcome": -24.59,
+   "outcome_binary": 0,
+   "age": 43,
+   "severity": 55.7
+  },
+  {
+   "subject_id": "SYN-0283",
+   "treatment": 0,
+   "mediator": 43.94,
+   "outcome": -1.35,
+   "outcome_binary": 1,
+   "age": 69,
+   "severity": 56.3
+  },
+  {
+   "subject_id": "SYN-0284",
+   "treatment": 1,
+   "mediator": 46.8,
+   "outcome": -18.54,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 45.6
+  },
+  {
+   "subject_id": "SYN-0285",
+   "treatment": 0,
+   "mediator": 40.99,
+   "outcome": -6.65,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 37.4
+  },
+  {
+   "subject_id": "SYN-0286",
+   "treatment": 0,
+   "mediator": 40.55,
+   "outcome": -10.67,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 51.3
+  },
+  {
+   "subject_id": "SYN-0287",
+   "treatment": 1,
+   "mediator": 59.45,
+   "outcome": -18.81,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 53.6
+  },
+  {
+   "subject_id": "SYN-0288",
+   "treatment": 1,
+   "mediator": 45.87,
+   "outcome": -14.31,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 40.1
+  },
+  {
+   "subject_id": "SYN-0289",
+   "treatment": 0,
+   "mediator": 49.85,
+   "outcome": -9.02,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 51.1
+  },
+  {
+   "subject_id": "SYN-0290",
+   "treatment": 0,
+   "mediator": 47.96,
+   "outcome": -2.63,
+   "outcome_binary": 0,
+   "age": 43,
+   "severity": 50.1
+  },
+  {
+   "subject_id": "SYN-0291",
+   "treatment": 0,
+   "mediator": 39.96,
+   "outcome": -7.21,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 52.6
+  },
+  {
+   "subject_id": "SYN-0292",
+   "treatment": 1,
+   "mediator": 43.35,
+   "outcome": -8.36,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 63.7
+  },
+  {
+   "subject_id": "SYN-0293",
+   "treatment": 0,
+   "mediator": 46.14,
+   "outcome": -14.66,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 54.6
+  },
+  {
+   "subject_id": "SYN-0294",
+   "treatment": 1,
+   "mediator": 67.0,
+   "outcome": -7.53,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 75.1
+  },
+  {
+   "subject_id": "SYN-0295",
+   "treatment": 0,
+   "mediator": 38.42,
+   "outcome": -11.17,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 35.3
+  },
+  {
+   "subject_id": "SYN-0296",
+   "treatment": 0,
+   "mediator": 37.78,
+   "outcome": 4.55,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 57.6
+  },
+  {
+   "subject_id": "SYN-0297",
+   "treatment": 0,
+   "mediator": 37.9,
+   "outcome": -0.12,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 64.2
+  },
+  {
+   "subject_id": "SYN-0298",
+   "treatment": 1,
+   "mediator": 53.52,
+   "outcome": -11.96,
+   "outcome_binary": 0,
+   "age": 70,
+   "severity": 57.7
+  },
+  {
+   "subject_id": "SYN-0299",
+   "treatment": 0,
+   "mediator": 47.36,
+   "outcome": 4.64,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 65.9
+  },
+  {
+   "subject_id": "SYN-0300",
+   "treatment": 1,
+   "mediator": 33.11,
+   "outcome": -8.64,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 51.3
+  },
+  {
+   "subject_id": "SYN-0301",
+   "treatment": 0,
+   "mediator": 58.24,
+   "outcome": -12.7,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 44.9
+  },
+  {
+   "subject_id": "SYN-0302",
+   "treatment": 0,
+   "mediator": 43.25,
+   "outcome": -16.04,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 48.0
+  },
+  {
+   "subject_id": "SYN-0303",
+   "treatment": 1,
+   "mediator": 45.03,
+   "outcome": -13.77,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 53.9
+  },
+  {
+   "subject_id": "SYN-0304",
+   "treatment": 1,
+   "mediator": 52.61,
+   "outcome": -9.73,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 49.5
+  },
+  {
+   "subject_id": "SYN-0305",
+   "treatment": 1,
+   "mediator": 55.64,
+   "outcome": -22.3,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 43.8
+  },
+  {
+   "subject_id": "SYN-0306",
+   "treatment": 1,
+   "mediator": 49.67,
+   "outcome": -11.03,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 42.8
+  },
+  {
+   "subject_id": "SYN-0307",
+   "treatment": 0,
+   "mediator": 43.42,
+   "outcome": -9.14,
+   "outcome_binary": 1,
+   "age": 48,
+   "severity": 49.3
+  },
+  {
+   "subject_id": "SYN-0308",
+   "treatment": 0,
+   "mediator": 42.69,
+   "outcome": -10.69,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 56.0
+  },
+  {
+   "subject_id": "SYN-0309",
+   "treatment": 0,
+   "mediator": 32.33,
+   "outcome": 0.34,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 41.7
+  },
+  {
+   "subject_id": "SYN-0310",
+   "treatment": 1,
+   "mediator": 54.34,
+   "outcome": -22.86,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 52.4
+  },
+  {
+   "subject_id": "SYN-0311",
+   "treatment": 1,
+   "mediator": 46.07,
+   "outcome": -0.97,
+   "outcome_binary": 0,
+   "age": 64,
+   "severity": 41.2
+  },
+  {
+   "subject_id": "SYN-0312",
+   "treatment": 1,
+   "mediator": 44.77,
+   "outcome": -14.69,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 50.9
+  },
+  {
+   "subject_id": "SYN-0313",
+   "treatment": 1,
+   "mediator": 38.68,
+   "outcome": -6.55,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 45.0
+  },
+  {
+   "subject_id": "SYN-0314",
+   "treatment": 1,
+   "mediator": 48.42,
+   "outcome": -10.37,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 55.5
+  },
+  {
+   "subject_id": "SYN-0315",
+   "treatment": 1,
+   "mediator": 49.47,
+   "outcome": -20.19,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 38.2
+  },
+  {
+   "subject_id": "SYN-0316",
+   "treatment": 0,
+   "mediator": 46.93,
+   "outcome": -5.73,
+   "outcome_binary": 0,
+   "age": 48,
+   "severity": 50.4
+  },
+  {
+   "subject_id": "SYN-0317",
+   "treatment": 1,
+   "mediator": 54.5,
+   "outcome": -8.52,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 59.0
+  },
+  {
+   "subject_id": "SYN-0318",
+   "treatment": 0,
+   "mediator": 38.84,
+   "outcome": -8.41,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 46.0
+  },
+  {
+   "subject_id": "SYN-0319",
+   "treatment": 1,
+   "mediator": 44.76,
+   "outcome": -2.46,
+   "outcome_binary": 0,
+   "age": 72,
+   "severity": 52.2
+  },
+  {
+   "subject_id": "SYN-0320",
+   "treatment": 0,
+   "mediator": 31.99,
+   "outcome": -3.96,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 33.7
+  },
+  {
+   "subject_id": "SYN-0321",
+   "treatment": 1,
+   "mediator": 74.7,
+   "outcome": -22.01,
+   "outcome_binary": 1,
+   "age": 65,
+   "severity": 53.5
+  },
+  {
+   "subject_id": "SYN-0322",
+   "treatment": 1,
+   "mediator": 48.46,
+   "outcome": -12.22,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 48.4
+  },
+  {
+   "subject_id": "SYN-0323",
+   "treatment": 1,
+   "mediator": 57.45,
+   "outcome": -11.04,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 56.4
+  },
+  {
+   "subject_id": "SYN-0324",
+   "treatment": 1,
+   "mediator": 59.14,
+   "outcome": -8.75,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 51.4
+  },
+  {
+   "subject_id": "SYN-0325",
+   "treatment": 0,
+   "mediator": 43.0,
+   "outcome": -11.05,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 55.4
+  },
+  {
+   "subject_id": "SYN-0326",
+   "treatment": 1,
+   "mediator": 54.84,
+   "outcome": -14.65,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 49.5
+  },
+  {
+   "subject_id": "SYN-0327",
+   "treatment": 1,
+   "mediator": 44.91,
+   "outcome": -9.41,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 54.7
+  },
+  {
+   "subject_id": "SYN-0328",
+   "treatment": 0,
+   "mediator": 41.63,
+   "outcome": -1.42,
+   "outcome_binary": 1,
+   "age": 38,
+   "severity": 60.4
+  },
+  {
+   "subject_id": "SYN-0329",
+   "treatment": 1,
+   "mediator": 47.35,
+   "outcome": -10.57,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 49.2
+  },
+  {
+   "subject_id": "SYN-0330",
+   "treatment": 1,
+   "mediator": 54.4,
+   "outcome": -21.44,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 19.4
+  },
+  {
+   "subject_id": "SYN-0331",
+   "treatment": 0,
+   "mediator": 43.55,
+   "outcome": -14.32,
+   "outcome_binary": 0,
+   "age": 59,
+   "severity": 46.2
+  },
+  {
+   "subject_id": "SYN-0332",
+   "treatment": 0,
+   "mediator": 44.29,
+   "outcome": -7.48,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 42.4
+  },
+  {
+   "subject_id": "SYN-0333",
+   "treatment": 1,
+   "mediator": 45.05,
+   "outcome": -7.75,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 49.6
+  },
+  {
+   "subject_id": "SYN-0334",
+   "treatment": 1,
+   "mediator": 54.32,
+   "outcome": -12.5,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 54.3
+  },
+  {
+   "subject_id": "SYN-0335",
+   "treatment": 1,
+   "mediator": 44.84,
+   "outcome": -4.08,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 52.8
+  },
+  {
+   "subject_id": "SYN-0336",
+   "treatment": 1,
+   "mediator": 60.07,
+   "outcome": -10.56,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 59.8
+  },
+  {
+   "subject_id": "SYN-0337",
+   "treatment": 1,
+   "mediator": 42.88,
+   "outcome": -3.77,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 62.0
+  },
+  {
+   "subject_id": "SYN-0338",
+   "treatment": 1,
+   "mediator": 58.69,
+   "outcome": -17.93,
+   "outcome_binary": 0,
+   "age": 42,
+   "severity": 39.3
+  },
+  {
+   "subject_id": "SYN-0339",
+   "treatment": 1,
+   "mediator": 47.3,
+   "outcome": -14.89,
+   "outcome_binary": 0,
+   "age": 62,
+   "severity": 62.6
+  },
+  {
+   "subject_id": "SYN-0340",
+   "treatment": 1,
+   "mediator": 50.74,
+   "outcome": -16.27,
+   "outcome_binary": 0,
+   "age": 63,
+   "severity": 43.8
+  },
+  {
+   "subject_id": "SYN-0341",
+   "treatment": 1,
+   "mediator": 46.89,
+   "outcome": -9.35,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 58.2
+  },
+  {
+   "subject_id": "SYN-0342",
+   "treatment": 0,
+   "mediator": 37.33,
+   "outcome": -2.84,
+   "outcome_binary": 0,
+   "age": 49,
+   "severity": 56.1
+  },
+  {
+   "subject_id": "SYN-0343",
+   "treatment": 0,
+   "mediator": 26.23,
+   "outcome": -16.23,
+   "outcome_binary": 1,
+   "age": 62,
+   "severity": 19.4
+  },
+  {
+   "subject_id": "SYN-0344",
+   "treatment": 1,
+   "mediator": 52.8,
+   "outcome": -17.02,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 48.2
+  },
+  {
+   "subject_id": "SYN-0345",
+   "treatment": 0,
+   "mediator": 39.8,
+   "outcome": -8.18,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 44.3
+  },
+  {
+   "subject_id": "SYN-0346",
+   "treatment": 1,
+   "mediator": 47.76,
+   "outcome": -5.89,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 39.0
+  },
+  {
+   "subject_id": "SYN-0347",
+   "treatment": 0,
+   "mediator": 47.12,
+   "outcome": -13.45,
+   "outcome_binary": 1,
+   "age": 48,
+   "severity": 56.8
+  },
+  {
+   "subject_id": "SYN-0348",
+   "treatment": 1,
+   "mediator": 56.08,
+   "outcome": -19.1,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 52.8
+  },
+  {
+   "subject_id": "SYN-0349",
+   "treatment": 1,
+   "mediator": 38.37,
+   "outcome": -5.82,
+   "outcome_binary": 1,
+   "age": 70,
+   "severity": 43.6
+  },
+  {
+   "subject_id": "SYN-0350",
+   "treatment": 1,
+   "mediator": 55.04,
+   "outcome": -11.69,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 58.2
+  },
+  {
+   "subject_id": "SYN-0351",
+   "treatment": 0,
+   "mediator": 37.72,
+   "outcome": -2.26,
+   "outcome_binary": 0,
+   "age": 55,
+   "severity": 44.2
+  },
+  {
+   "subject_id": "SYN-0352",
+   "treatment": 0,
+   "mediator": 49.69,
+   "outcome": -13.89,
+   "outcome_binary": 0,
+   "age": 71,
+   "severity": 58.3
+  },
+  {
+   "subject_id": "SYN-0353",
+   "treatment": 0,
+   "mediator": 40.89,
+   "outcome": -16.2,
+   "outcome_binary": 1,
+   "age": 40,
+   "severity": 48.0
+  },
+  {
+   "subject_id": "SYN-0354",
+   "treatment": 1,
+   "mediator": 60.24,
+   "outcome": -28.96,
+   "outcome_binary": 0,
+   "age": 44,
+   "severity": 59.8
+  },
+  {
+   "subject_id": "SYN-0355",
+   "treatment": 1,
+   "mediator": 41.02,
+   "outcome": -19.64,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 47.9
+  },
+  {
+   "subject_id": "SYN-0356",
+   "treatment": 1,
+   "mediator": 48.04,
+   "outcome": -16.13,
+   "outcome_binary": 0,
+   "age": 68,
+   "severity": 44.7
+  },
+  {
+   "subject_id": "SYN-0357",
+   "treatment": 1,
+   "mediator": 41.77,
+   "outcome": -10.4,
+   "outcome_binary": 0,
+   "age": 47,
+   "severity": 33.0
+  },
+  {
+   "subject_id": "SYN-0358",
+   "treatment": 1,
+   "mediator": 59.95,
+   "outcome": -19.29,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 47.0
+  },
+  {
+   "subject_id": "SYN-0359",
+   "treatment": 0,
+   "mediator": 55.44,
+   "outcome": -16.14,
+   "outcome_binary": 0,
+   "age": 50,
+   "severity": 53.4
+  },
+  {
+   "subject_id": "SYN-0360",
+   "treatment": 0,
+   "mediator": 33.72,
+   "outcome": -9.91,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 35.3
+  },
+  {
+   "subject_id": "SYN-0361",
+   "treatment": 1,
+   "mediator": 47.0,
+   "outcome": -10.98,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 61.4
+  },
+  {
+   "subject_id": "SYN-0362",
+   "treatment": 1,
+   "mediator": 41.86,
+   "outcome": -21.88,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 54.1
+  },
+  {
+   "subject_id": "SYN-0363",
+   "treatment": 1,
+   "mediator": 54.2,
+   "outcome": -5.98,
+   "outcome_binary": 0,
+   "age": 69,
+   "severity": 53.3
+  },
+  {
+   "subject_id": "SYN-0364",
+   "treatment": 0,
+   "mediator": 44.45,
+   "outcome": -8.13,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 48.4
+  },
+  {
+   "subject_id": "SYN-0365",
+   "treatment": 1,
+   "mediator": 55.48,
+   "outcome": -16.15,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 46.8
+  },
+  {
+   "subject_id": "SYN-0366",
+   "treatment": 0,
+   "mediator": 52.14,
+   "outcome": -18.89,
+   "outcome_binary": 1,
+   "age": 69,
+   "severity": 44.2
+  },
+  {
+   "subject_id": "SYN-0367",
+   "treatment": 0,
+   "mediator": 41.16,
+   "outcome": -6.57,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 45.8
+  },
+  {
+   "subject_id": "SYN-0368",
+   "treatment": 0,
+   "mediator": 47.15,
+   "outcome": -11.2,
+   "outcome_binary": 0,
+   "age": 61,
+   "severity": 62.4
+  },
+  {
+   "subject_id": "SYN-0369",
+   "treatment": 1,
+   "mediator": 48.41,
+   "outcome": -17.7,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 48.1
+  },
+  {
+   "subject_id": "SYN-0370",
+   "treatment": 0,
+   "mediator": 31.24,
+   "outcome": 1.29,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 42.1
+  },
+  {
+   "subject_id": "SYN-0371",
+   "treatment": 1,
+   "mediator": 55.62,
+   "outcome": -13.75,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 62.4
+  },
+  {
+   "subject_id": "SYN-0372",
+   "treatment": 0,
+   "mediator": 39.1,
+   "outcome": -1.04,
+   "outcome_binary": 0,
+   "age": 41,
+   "severity": 47.9
+  },
+  {
+   "subject_id": "SYN-0373",
+   "treatment": 0,
+   "mediator": 30.23,
+   "outcome": -7.22,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 43.1
+  },
+  {
+   "subject_id": "SYN-0374",
+   "treatment": 0,
+   "mediator": 43.31,
+   "outcome": -4.82,
+   "outcome_binary": 0,
+   "age": 40,
+   "severity": 61.6
+  },
+  {
+   "subject_id": "SYN-0375",
+   "treatment": 0,
+   "mediator": 41.53,
+   "outcome": -8.15,
+   "outcome_binary": 0,
+   "age": 36,
+   "severity": 32.0
+  },
+  {
+   "subject_id": "SYN-0376",
+   "treatment": 1,
+   "mediator": 57.72,
+   "outcome": -13.86,
+   "outcome_binary": 0,
+   "age": 51,
+   "severity": 35.6
+  },
+  {
+   "subject_id": "SYN-0377",
+   "treatment": 1,
+   "mediator": 49.9,
+   "outcome": -10.44,
+   "outcome_binary": 0,
+   "age": 38,
+   "severity": 58.2
+  },
+  {
+   "subject_id": "SYN-0378",
+   "treatment": 0,
+   "mediator": 36.26,
+   "outcome": -8.25,
+   "outcome_binary": 1,
+   "age": 37,
+   "severity": 67.1
+  },
+  {
+   "subject_id": "SYN-0379",
+   "treatment": 1,
+   "mediator": 59.05,
+   "outcome": -20.58,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 52.4
+  },
+  {
+   "subject_id": "SYN-0380",
+   "treatment": 1,
+   "mediator": 50.46,
+   "outcome": -8.73,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 57.4
+  },
+  {
+   "subject_id": "SYN-0381",
+   "treatment": 1,
+   "mediator": 56.01,
+   "outcome": -24.72,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 44.5
+  },
+  {
+   "subject_id": "SYN-0382",
+   "treatment": 1,
+   "mediator": 55.29,
+   "outcome": -15.4,
+   "outcome_binary": 0,
+   "age": 35,
+   "severity": 50.2
+  },
+  {
+   "subject_id": "SYN-0383",
+   "treatment": 0,
+   "mediator": 35.17,
+   "outcome": -13.75,
+   "outcome_binary": 0,
+   "age": 60,
+   "severity": 47.4
+  },
+  {
+   "subject_id": "SYN-0384",
+   "treatment": 0,
+   "mediator": 43.28,
+   "outcome": -4.52,
+   "outcome_binary": 0,
+   "age": 39,
+   "severity": 45.3
+  },
+  {
+   "subject_id": "SYN-0385",
+   "treatment": 0,
+   "mediator": 39.44,
+   "outcome": -16.73,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 38.2
+  },
+  {
+   "subject_id": "SYN-0386",
+   "treatment": 0,
+   "mediator": 50.15,
+   "outcome": -7.88,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 48.5
+  },
+  {
+   "subject_id": "SYN-0387",
+   "treatment": 0,
+   "mediator": 40.58,
+   "outcome": -16.53,
+   "outcome_binary": 1,
+   "age": 53,
+   "severity": 40.7
+  },
+  {
+   "subject_id": "SYN-0388",
+   "treatment": 1,
+   "mediator": 48.57,
+   "outcome": -15.93,
+   "outcome_binary": 0,
+   "age": 66,
+   "severity": 39.7
+  },
+  {
+   "subject_id": "SYN-0389",
+   "treatment": 0,
+   "mediator": 54.03,
+   "outcome": -11.66,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 60.6
+  },
+  {
+   "subject_id": "SYN-0390",
+   "treatment": 0,
+   "mediator": 45.22,
+   "outcome": -8.55,
+   "outcome_binary": 0,
+   "age": 52,
+   "severity": 59.6
+  },
+  {
+   "subject_id": "SYN-0391",
+   "treatment": 1,
+   "mediator": 45.66,
+   "outcome": -20.77,
+   "outcome_binary": 0,
+   "age": 57,
+   "severity": 41.1
+  },
+  {
+   "subject_id": "SYN-0392",
+   "treatment": 1,
+   "mediator": 54.84,
+   "outcome": -12.55,
+   "outcome_binary": 0,
+   "age": 58,
+   "severity": 54.7
+  },
+  {
+   "subject_id": "SYN-0393",
+   "treatment": 0,
+   "mediator": 38.93,
+   "outcome": -6.09,
+   "outcome_binary": 1,
+   "age": 56,
+   "severity": 56.7
+  },
+  {
+   "subject_id": "SYN-0394",
+   "treatment": 1,
+   "mediator": 51.43,
+   "outcome": -10.13,
+   "outcome_binary": 0,
+   "age": 46,
+   "severity": 57.3
+  },
+  {
+   "subject_id": "SYN-0395",
+   "treatment": 1,
+   "mediator": 36.37,
+   "outcome": -8.55,
+   "outcome_binary": 0,
+   "age": 53,
+   "severity": 47.9
+  },
+  {
+   "subject_id": "SYN-0396",
+   "treatment": 0,
+   "mediator": 51.1,
+   "outcome": -6.17,
+   "outcome_binary": 0,
+   "age": 34,
+   "severity": 61.1
+  },
+  {
+   "subject_id": "SYN-0397",
+   "treatment": 1,
+   "mediator": 58.08,
+   "outcome": -9.52,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 48.8
+  },
+  {
+   "subject_id": "SYN-0398",
+   "treatment": 1,
+   "mediator": 63.53,
+   "outcome": -23.81,
+   "outcome_binary": 0,
+   "age": 56,
+   "severity": 58.1
+  },
+  {
+   "subject_id": "SYN-0399",
+   "treatment": 0,
+   "mediator": 36.8,
+   "outcome": -10.61,
+   "outcome_binary": 0,
+   "age": 54,
+   "severity": 49.4
+  },
+  {
+   "subject_id": "SYN-0400",
+   "treatment": 1,
+   "mediator": 46.92,
+   "outcome": -2.79,
+   "outcome_binary": 0,
+   "age": 65,
+   "severity": 57.1
+  }
+ ]
+}

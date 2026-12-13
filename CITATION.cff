@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "clinical-mediation: A zero-dependency CLI for clinical causal mediation analysis"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+abstract: >-
+  A pure-Python, zero-dependency command line tool and library for clinical
+  causal mediation analysis. It implements the Imai-Keele-Tingley
+  potential-outcomes framework (ACME, ADE, total effect, proportion mediated),
+  Baron-Kenny/Sobel, Aroian and Goodman tests, exposure-mediator interaction,
+  deterministic quasi-Bayesian Monte Carlo and nonparametric bootstrap
+  inference, and the Imai-Keele-Yamamoto correlated-residual sensitivity
+  analysis over a rho grid. Publication-ready SVG graphics are generated
+  without third-party plotting libraries.
+authors:
+  - name: "clinical-mediation contributors"
+repository-code: "https://github.com/871922384/clinical-causal-mediation-analysis-cli"
+url: "https://jikeyan.cn/en/tools/"
+keywords:
+  - causal inference
+  - mediation analysis
+  - ACME
+  - ADE
+  - biostatistics
+  - sensitivity analysis
+  - clinical research

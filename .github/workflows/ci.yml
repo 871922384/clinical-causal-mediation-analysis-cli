@@ -1,0 +1,172 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+  gallery:
+    name: Gallery determinism
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Rebuild gallery
+        run: bash scripts/build_gallery.sh
+      - name: Fail on nondeterministic SVG
+        run: git diff --exit-code -- gallery
+
+  wheel:
+    name: Wheel build and installed CLI smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wheel
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --wheel
+      - name: Install wheel into a fresh virtual environment
+        run: |
+          python -m venv /tmp/cm-venv
+          /tmp/cm-venv/bin/pip install --no-index --find-links dist clinical-mediation-cli
+      - name: Version smoke
+        run: /tmp/cm-venv/bin/clinical-mediation --version | grep -F "clinical-mediation 1.0.0"
+      - name: Analysis smoke
+        run: |
+          /tmp/cm-venv/bin/clinical-mediation mediate \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --n-sims 100 --seed 42 --json > /tmp/mediate.json
+          python - <<'PY'
+          import json
+          payload = json.load(open("/tmp/mediate.json"))
+          assert payload["engine"] == "mediate"
+          assert payload["version"] == "1.0.0"
+          assert payload["n"] == 400
+          assert abs(payload["decomposition"]["acme_average"] - (-3.4430862555672292)) < 1e-12
+          assert abs(payload["decomposition"]["total_effect"] - (-7.0383492874317302)) < 1e-12
+          acme = payload["effects"]["acme"]
+          assert acme["ci_low"] < acme["ci_high"]
+          assert 0.0 <= acme["p_value"] <= 1.0
+          PY
+      - name: Sensitivity and SVG smoke
+        run: |
+          /tmp/cm-venv/bin/clinical-mediation sensitivity \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --n-sims 100 --rho-grid=-0.2:0.2:0.1 --json > /tmp/sensitivity.json
+          /tmp/cm-venv/bin/clinical-mediation plot-mediation \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --n-sims 100 --out /tmp/mediation.svg
+          /tmp/cm-venv/bin/clinical-mediation plot-sensitivity \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --n-sims 100 --rho-grid=-0.2:0.2:0.1 --out /tmp/sensitivity.svg
+          python - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          payload = json.load(open("/tmp/sensitivity.json"))
+          assert payload["engine"] == "sensitivity"
+          assert len(payload["grid"]) == 5
+          for name in ("/tmp/mediation.svg", "/tmp/sensitivity.svg"):
+              root = ET.parse(name).getroot()
+              assert root.tag.endswith("svg")
+          PY
+      - name: R-code emitter smoke
+        run: |
+          /tmp/cm-venv/bin/clinical-mediation mediate \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --r-code > /tmp/r_code.R
+          grep -F "Sobel_SE" /tmp/r_code.R
+          grep -F "rho_at_zero" /tmp/r_code.R
+
+  r-crosscheck:
+    name: R 4.6.1 numerical cross-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "release"
+          use-public-rspm: true
+      - name: Install jsonlite
+        run: Rscript -e 'install.packages("jsonlite", repos = "https://cloud.r-project.org")'
+      - name: Install Python package
+        run: python -m pip install -e .
+      - name: Emit R reference
+        run: Rscript examples/r_cross_check.R --emit tests/r_reference_mediation.json
+      - name: Compare Python to R
+        run: python -m unittest tests.test_r_crosscheck -v
+      - name: Execute --r-code linear script
+        run: |
+          clinical-mediation mediate \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome \
+            --covariates age,severity --r-code > /tmp/r_code_linear.R
+          Rscript /tmp/r_code_linear.R > /tmp/r_code_linear.out
+          python - <<'PY'
+          import re
+          text = open("/tmp/r_code_linear.out").read()
+          def scalar(name):
+              match = re.search(rf"^{name}=(-?[0-9.eE+]+)$", text, re.MULTILINE)
+              assert match is not None, name
+              return float(match.group(1))
+          assert abs(scalar("ACME_control") - (-3.4430862555672292)) < 1e-9
+          assert abs(scalar("ADE_control") - (-3.5952630318645005)) < 1e-9
+          assert abs(scalar("TE") - (-7.0383492874317302)) < 1e-9
+          assert abs(scalar("rho_at_zero") - (-0.49084228043060818)) < 1e-9
+          PY
+      - name: Execute --r-code logistic script
+        run: |
+          clinical-mediation mediate \
+            --data examples/syn_trial_mediation.csv \
+            --treatment treatment --mediator mediator --outcome outcome_binary \
+            --covariates age,severity --outcome-family logit --r-code > /tmp/r_code_logit.R
+          Rscript /tmp/r_code_logit.R > /tmp/r_code_logit.out
+          python - <<'PY'
+          import re
+          text = open("/tmp/r_code_logit.out").read()
+          def scalar(name):
+              match = re.search(rf"^{name}=(-?[0-9.eE+]+)$", text, re.MULTILINE)
+              assert match is not None, name
+              return float(match.group(1))
+          assert abs(scalar("ACME_control") - 0.022873374550606229) < 1e-9
+          assert abs(scalar("ADE_control") - (-0.092925224131511039)) < 1e-9
+          assert abs(scalar("TE") - (-0.086467695494492014)) < 1e-9
+          PY

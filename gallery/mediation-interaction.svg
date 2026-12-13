@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#52606d"/>
+</marker>
+</defs>
+<rect x="0.00" y="0.00" width="1040.00" height="660.00" fill="#ffffff"/>
+<text x="48.00" y="48.00" font-size="22.00" fill="#1f2933" text-anchor="start" font-weight="bold">Causal mediation decomposition</text>
+<text x="48.00" y="72.00" font-size="12.00" fill="#52606d" text-anchor="start">N = 400   |   outcome: linear   |   interaction: yes   |   quasi-bayes, 1000 draws</text>
+<rect x="60.00" y="168.00" width="168.00" height="62.00" fill="#f5f7fa" rx="10.00" stroke="#d9e2ec" stroke-width="1.00"/>
+<text x="144.00" y="195.00" font-size="15.00" fill="#1f2933" text-anchor="middle" font-weight="bold">Treatment</text>
+<text x="144.00" y="213.00" font-size="11.00" fill="#52606d" text-anchor="middle">treatment</text>
+<rect x="436.00" y="96.00" width="168.00" height="62.00" fill="#f5f7fa" rx="10.00" stroke="#d9e2ec" stroke-width="1.00"/>
+<text x="520.00" y="123.00" font-size="15.00" fill="#1f2933" text-anchor="middle" font-weight="bold">Mediator</text>
+<text x="520.00" y="141.00" font-size="11.00" fill="#52606d" text-anchor="middle">mediator</text>
+<rect x="812.00" y="168.00" width="168.00" height="62.00" fill="#f5f7fa" rx="10.00" stroke="#d9e2ec" stroke-width="1.00"/>
+<text x="896.00" y="195.00" font-size="15.00" fill="#1f2933" text-anchor="middle" font-weight="bold">Outcome</text>
+<text x="896.00" y="213.00" font-size="11.00" fill="#52606d" text-anchor="middle">outcome</text>
+<line x1="232.00" y1="192.00" x2="430.00" y2="132.00" stroke="#1f2933" stroke-width="1.00" marker-end="url(#arrow)"/>
+<line x1="610.00" y1="132.00" x2="808.00" y2="192.00" stroke="#1f2933" stroke-width="1.00" marker-end="url(#arrow)"/>
+<line x1="232.00" y1="212.00" x2="808.00" y2="212.00" stroke="#1f2933" stroke-width="1.00" marker-end="url(#arrow)"/>
+<text x="330.00" y="154.00" font-size="14.00" fill="#0f766e" text-anchor="start" font-weight="bold" font-style="italic">a</text>
+<text x="710.00" y="154.00" font-size="14.00" fill="#0f766e" text-anchor="start" font-weight="bold" font-style="italic">b</text>
+<text x="520.00" y="203.00" font-size="12.00" fill="#52606d" text-anchor="middle">c' (direct)</text>
+<text x="48.00" y="296.00" font-size="15.00" fill="#1f2933" text-anchor="start" font-weight="bold">Effect estimates with 95% confidence intervals</text>
+<line x1="615.17" y1="316.00" x2="615.17" y2="518.00" stroke="#d9e2ec" stroke-width="1.00"/>
+<text x="216.00" y="353.00" font-size="13.00" fill="#1f2933" text-anchor="end">ACME</text>
+<rect x="466.69" y="336.00" width="148.47" height="26.00" fill="#b91c1c" rx="3.00" fill-opacity="0.82"/>
+<line x1="428.31" y1="349.00" x2="503.09" y2="349.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="428.31" y1="342.00" x2="428.31" y2="356.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="503.09" y1="342.00" x2="503.09" y2="356.00" stroke="#1f2933" stroke-width="1.40"/>
+<text x="668.00" y="353.00" font-size="11.00" fill="#52606d" text-anchor="start">-3.460  [-4.355, -2.612]</text>
+<text x="216.00" y="423.00" font-size="13.00" fill="#1f2933" text-anchor="end">ADE</text>
+<rect x="461.69" y="406.00" width="153.48" height="26.00" fill="#b91c1c" rx="3.00" fill-opacity="0.82"/>
+<line x1="407.32" y1="419.00" x2="513.02" y2="419.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="407.32" y1="412.00" x2="407.32" y2="426.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="513.02" y1="412.00" x2="513.02" y2="426.00" stroke="#1f2933" stroke-width="1.40"/>
+<text x="668.00" y="423.00" font-size="11.00" fill="#52606d" text-anchor="start">-3.577  [-4.844, -2.381]</text>
+<text x="216.00" y="493.00" font-size="13.00" fill="#1f2933" text-anchor="end">Total effect</text>
+<rect x="313.21" y="476.00" width="301.96" height="26.00" fill="#b91c1c" rx="3.00" fill-opacity="0.82"/>
+<line x1="266.83" y1="489.00" x2="362.10" y2="489.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="266.83" y1="482.00" x2="266.83" y2="496.00" stroke="#1f2933" stroke-width="1.40"/>
+<line x1="362.10" y1="482.00" x2="362.10" y2="496.00" stroke="#1f2933" stroke-width="1.40"/>
+<text x="668.00" y="493.00" font-size="11.00" fill="#52606d" text-anchor="start">-7.037  [-8.118, -5.898]</text>
+<line x1="293.36" y1="516.00" x2="293.36" y2="522.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="293.36" y="538.00" font-size="10.00" fill="#52606d" text-anchor="middle">-7.500</text>
+<line x1="400.63" y1="516.00" x2="400.63" y2="522.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="400.63" y="538.00" font-size="10.00" fill="#52606d" text-anchor="middle">-5.000</text>
+<line x1="507.90" y1="516.00" x2="507.90" y2="522.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="507.90" y="538.00" font-size="10.00" fill="#52606d" text-anchor="middle">-2.500</text>
+<line x1="615.17" y1="516.00" x2="615.17" y2="522.00" stroke="#52606d" stroke-width="1.00"/>
+<text x="615.17" y="538.00" font-size="10.00" fill="#52606d" text-anchor="middle">0.000</text>
+<rect x="842.00" y="300.00" width="166.00" height="150.00" fill="#f5f7fa" rx="12.00" stroke="#d9e2ec" stroke-width="1.00"/>
+<text x="858.00" y="330.00" font-size="14.00" fill="#1f2933" text-anchor="start" font-weight="bold">Proportion</text>
+<text x="858.00" y="348.00" font-size="14.00" fill="#1f2933" text-anchor="start" font-weight="bold">mediated</text>
+<text x="858.00" y="382.00" font-size="24.00" fill="#0f766e" text-anchor="start" font-weight="bold">0.492</text>
+<text x="858.00" y="404.00" font-size="10.00" fill="#52606d" text-anchor="start">CI [0.370, 0.618]</text>
+<text x="858.00" y="424.00" font-size="10.00" fill="#52606d" text-anchor="start">p = 0.0000</text>
+<text x="48.00" y="578.00" font-size="11.00" fill="#52606d" text-anchor="start">ACME: average causal mediation effect</text>
+<text x="48.00" y="594.00" font-size="11.00" fill="#52606d" text-anchor="start">ADE: average direct effect</text>
+<text x="48.00" y="640.00" font-size="10.00" fill="#52606d" text-anchor="start">Synthetic data only. Generated by clinical-mediation 1.0.0.</text>
+</svg>
