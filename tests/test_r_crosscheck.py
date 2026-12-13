@@ -38,7 +38,10 @@ def _coef_map(names: list[str], values: list[float]) -> dict[str, float]:
 
 class TestReferenceMetadata(unittest.TestCase):
     def test_r_version(self):
-        self.assertTrue(REF["meta"]["r_version"].startswith("R version 4.6.1"))
+        # The committed reference was produced by R 4.6.1.  CI may regenerate it
+        # with the pinned R release, so accept any R 4.x patch but require a
+        # well-formed version string.
+        self.assertRegex(REF["meta"]["r_version"], r"^R version 4\.\d+\.\d+")
 
     def test_sample_size(self):
         self.assertEqual(REF["meta"]["n"], 400)
